@@ -64,8 +64,8 @@ All signal decisions and traffic metrics are logged for further analysis, allowi
 ## Installation
 Clone the repository:
 ```bash
-git clone <your-repo-link>
-cd smart-traffic-management
+git clone https://github.com/Vartika1202/adaptive-traffic-computer-vision.git
+cd adaptive-traffic-computer-vision
 ```
 Install required dependencies:
 ``` bash
@@ -77,22 +77,32 @@ pip install -r requirements.txt
 - Ensure data.yaml contains your dataset configuration and class names.
 - Run the traffic simulation:
 ``` bash 
-python traffic_simulation.py
+python adaptive-traffic.py
 ```
 - Generated outputs and plots will appear in the outputs/ directory.
 
 ## Outputs
 ### Simulation Output (Colab)
 This log displays six cycles of an adaptive traffic signal simulation. It includes vehicle counts detected in each direction, signal timing decisions (green, yellow, red), fairness-based priority adjustments to prevent lane starvation, and emergency vehicle handling when applicable.
-! [Simulation Output] (/outputs/colab_output.png)
+
+<p align="center">
+<img src="outputs/colab_output.png" width="600">
+</p>
 
 ### Object Detection Results
 Output from the trained object detection model that locates and classifies different vehicle types in real-world traffic scenes using bounding boxes.
-! [Object Detection Results] (/outputs/val_batch2_pred.png)
+
+<p align="center">
+<img src="outputs/val_batch2_pred.png" width="500">
+</p>
 
 ## Visualization
 ### Traffic Simulation Log
-! [Traffic Simulation Log] (/plots/cycle_log.png)
+
+<p align="center">
+<img src="plots/cycle_log.png" width="700">
+</p>
+
 This table shows the adaptive traffic signal cycle log generated during the simulation.
 Each cycle records:
 - Vehicle counts from north, east, south, and west directions
@@ -103,19 +113,31 @@ Each cycle records:
 These logs help evaluate how the traffic controller adapts to changing traffic conditions.
 
 ### Model Performance (Average Detection Confidence)
-! [Average Detection Confidence] (/plots/average_ confidence.png)
+
+<p align="center">
+<img src="plots/average_confidence.png" width="600">
+</p>
+
 The average detection confidence across cycles remains high and stable, indicating reliable object detection performance.
 This stability suggests that the model maintains strong detection quality even as traffic conditions change.
 
 ### Detection Quality Metrics (PR Curve)
-! [PR Curve] (/plots/PR_curve.png)
+
+<p align="center">
+<img src="plots/PR_curve.png" width="600">
+</p>
+
 The Precision–Recall curve evaluates the balance between detection accuracy and detection coverage.
 - Precision measures how many predicted objects are correct.
 - Recall measures how many actual objects are detected.
 A strong curve indicates effective detection performance across vehicle categories.
 
 ### Error Analysis (Confusion Matrix)
-! [Confusion Matrix] (/plots/confusion_matrix.png)
+
+<p align="center">
+<img src="plots/confusion_matrix.png" width="600">
+</p>
+
 The confusion matrix shows the classification performance across different vehicle categories.
 Most classes exhibit strong accuracy, particularly:
 - Cars
