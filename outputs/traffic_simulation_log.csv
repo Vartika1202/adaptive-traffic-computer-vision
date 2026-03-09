@@ -1,0 +1,7 @@
+Cycle,Count_north,Count_east,Count_south,Count_west,Green_Direction,Green_Duration,Yellow_Duration,Red_Duration_north,Red_Duration_east,Red_Duration_south,Red_Duration_west,Emergency,Skip_Counts,Confidence_north,Confidence_east,Confidence_south,Confidence_west
+1,3,27,3,4,east,20,8,76,76,76,76,No,"{'north': 1, 'east': 0, 'south': 1, 'west': 1}",0.928983529,0.81834826,0.95297869,0.949344352
+2,3,21,3,4,east,41,8,97,76,97,97,No,"{'north': 2, 'east': 0, 'south': 2, 'west': 2}",0.928983529,0.717441511,0.95297869,0.949344352
+3,3,21,3,31,west,20,8,88,76,88,88,No,"{'north': 3, 'east': 1, 'south': 3, 'west': 0}",0.928983529,0.717441511,0.95297869,0.764771063
+4,5,21,3,31,north,20,8,115,103,115,88,No,"{'north': 0, 'east': 2, 'south': 4, 'west': 1}",0.842383814,0.717441511,0.95297869,0.764771063
+5,5,21,11,31,south,20,8,115,103,115,88,No,"{'north': 1, 'east': 3, 'south': 0, 'west': 2}",0.842383814,0.717441511,0.89605675,0.764771063
+6,5,3,11,31,east,32,8,115,103,115,88,No,"{'north': 2, 'east': 0, 'south': 1, 'west': 3}",0.842383814,0.750059406,0.89605675,0.764771063
